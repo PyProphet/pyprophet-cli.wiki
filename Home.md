@@ -16,7 +16,7 @@ pip install pyprophet-brutus-driver
 
 This module can also be adapted to the particular used cloud or cluster environment.
 
-## Job execution using pyprophet-brutus-driver:
+## Job execution using pyprophet-brutus-driver
 If the three modules have been properly configured, PyProphet jobs can be submitted using the following command:
 
 ```
