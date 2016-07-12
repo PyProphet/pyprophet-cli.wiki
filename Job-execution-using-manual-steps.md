@@ -36,27 +36,27 @@ pyprophet-cli apply_weights --data-folder="/tmp/openswath_results/" --data-filen
 #### Run-specific context
 ```
 pyprophet-cli score --data-folder="/tmp/openswath_results/" --data-filename-pattern="*.tsv" \
---work-folder="/tmp/pyprophet_work/" --result-folder="/tmp/pyprophet_result_run" --separator="tab" \
---job-number 1 --job-count 3 --lambda=0.4 --statistics-mode=local --overwrite-results &
+--work-folder="/tmp/pyprophet_work/" --result-folder="/tmp/pyprophet_result_run_specific" --separator="tab" \
+--job-number 1 --job-count 3 --lambda=0.4 --statistics-mode=run-specific --overwrite-results &
 pyprophet-cli score --data-folder="/tmp/openswath_results/" --data-filename-pattern="*.tsv" \
---work-folder="/tmp/pyprophet_work/" --result-folder="/tmp/pyprophet_result_run" --separator="tab" \
---job-number 2 --job-count 3 --lambda=0.4 --statistics-mode=local --overwrite-results &
+--work-folder="/tmp/pyprophet_work/" --result-folder="/tmp/pyprophet_result_run_specific" --separator="tab" \
+--job-number 2 --job-count 3 --lambda=0.4 --statistics-mode=run-specific --overwrite-results &
 pyprophet-cli score --data-folder="/tmp/openswath_results/" --data-filename-pattern="*.tsv" \
---work-folder="/tmp/pyprophet_work/" --result-folder="/tmp/pyprophet_result_run" --separator="tab" \
---job-number 3 --job-count 3 --lambda=0.4 --statistics-mode=local --overwrite-results &
+--work-folder="/tmp/pyprophet_work/" --result-folder="/tmp/pyprophet_result_run_specific" --separator="tab" \
+--job-number 3 --job-count 3 --lambda=0.4 --statistics-mode=run-specific --overwrite-results &
 ```
 
 #### Experiment-wide context
 ```
 pyprophet-cli score --data-folder="/tmp/openswath_results/" --data-filename-pattern="*.tsv" \
---work-folder="/tmp/pyprophet_work/" --result-folder="/tmp/pyprophet_result_experiment" --separator="tab" \
---job-number 1 --job-count 3 --lambda=0.4 --statistics-mode=local-global &
+--work-folder="/tmp/pyprophet_work/" --result-folder="/tmp/pyprophet_result_experiment_wide" --separator="tab" \
+--job-number 1 --job-count 3 --lambda=0.4 --statistics-mode=experiment-wide &
 pyprophet-cli score --data-folder="/tmp/openswath_results/" --data-filename-pattern="*.tsv" \
---work-folder="/tmp/pyprophet_work/" --result-folder="/tmp/pyprophet_result_experiment" --separator="tab" \
---job-number 2 --job-count 3 --lambda=0.4 --statistics-mode=local-global &
+--work-folder="/tmp/pyprophet_work/" --result-folder="/tmp/pyprophet_result_experiment_wide" --separator="tab" \
+--job-number 2 --job-count 3 --lambda=0.4 --statistics-mode=experiment-wide &
 pyprophet-cli score --data-folder="/tmp/openswath_results/" --data-filename-pattern="*.tsv" \
---work-folder="/tmp/pyprophet_work/" --result-folder="/tmp/pyprophet_result_experiment" --separator="tab" \
---job-number 3 --job-count 3 --lambda=0.4 --statistics-mode=local-global &
+--work-folder="/tmp/pyprophet_work/" --result-folder="/tmp/pyprophet_result_experiment_wide" --separator="tab" \
+--job-number 3 --job-count 3 --lambda=0.4 --statistics-mode=experiment-wide &
 ```
 
 #### Global context
